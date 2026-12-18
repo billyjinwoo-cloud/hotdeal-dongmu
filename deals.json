@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 09:00 KST",
+  "updated_at": "2026-12-18 11:30 KST",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "6701873925",
+      "name": "엠보그 버거용 슬라이스 치즈",
+      "category": "식품",
+      "source_category": "로켓프레시",
+      "price": 10480,
+      "point": "점심 버거에 한 장씩 올려 먹는 48장 슬라이스 치즈",
+      "url": "https://link.coupang.com/a/jzxcx1evIG",
+      "rocket": true,
+      "free_shipping": false,
+      "added_at": "2026-12-18 11:30"
+    },
     {
       "id": "7992079901",
       "name": "데니그리스 유기농 사과 식초",
