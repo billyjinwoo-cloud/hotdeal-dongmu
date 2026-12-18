@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 14:00 KST",
+  "updated_at": "2026-12-18 19:30 KST",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "9196345662",
+      "name": "단미 고구마 듀얼 손난로 보조배터리 2p",
+      "category": "기타",
+      "source_category": "가전디지털",
+      "price": 35100,
+      "point": "추운 겨울밤 주머니에 쏙 넣어 두는 고구마 모양 손난로·보조배터리",
+      "url": "https://link.coupang.com/a/jz5ylFcvN6",
+      "rocket": true,
+      "free_shipping": false,
+      "added_at": "2026-12-18 19:30"
+    },
     {
       "id": "9430255074",
       "name": "레이즈 더블 크런치 씨위드 감자칩",
