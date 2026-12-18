@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 11:30 KST",
+  "updated_at": "2026-12-18 14:00 KST",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "9430255074",
+      "name": "레이즈 더블 크런치 씨위드 감자칩",
+      "category": "식품",
+      "source_category": "식품",
+      "price": 7440,
+      "point": "오후 세 시 출출함 달래는 씨위드맛 더블 크런치 감자칩 6봉",
+      "url": "https://link.coupang.com/a/jzIge1oz0K",
+      "rocket": true,
+      "free_shipping": false,
+      "added_at": "2026-12-18 14:00"
+    },
     {
       "id": "6701873925",
       "name": "엠보그 버거용 슬라이스 치즈",
