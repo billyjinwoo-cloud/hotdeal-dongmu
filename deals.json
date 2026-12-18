@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 19:30 KST",
+  "updated_at": "2026-12-18 21:30 KST",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "9235174023",
+      "name": "다우니 호텔 컬렉션 화이트티 초고농축 섬유유연제 본품",
+      "category": "생활·세제",
+      "source_category": "생활용품",
+      "price": 19920,
+      "point": "빨래 한 통에 5성급 호텔 로비 향 솔솔 나는 초고농축 섬유유연제",
+      "url": "https://link.coupang.com/a/jAd3cckEpw",
+      "rocket": true,
+      "free_shipping": false,
+      "added_at": "2026-12-18 21:30"
+    },
     {
       "id": "9196345662",
       "name": "단미 고구마 듀얼 손난로 보조배터리 2p",
