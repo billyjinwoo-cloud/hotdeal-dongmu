@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-19 09:00 KST",
+  "updated_at": "2026-12-19 11:30 KST",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "9024326226",
+      "name": "해야미 리얼 통 맥반석 오징어",
+      "category": "식품",
+      "source_category": "식품",
+      "price": 9900,
+      "point": "맥반석에 통째로 구운 오징어 한 마리를 그대로 씹는 9,900원 안주·간식",
+      "url": "https://link.coupang.com/a/jBb7nf6cp2",
+      "rocket": true,
+      "free_shipping": false,
+      "added_at": "2026-12-19 11:30"
+    },
     {
       "id": "328677319",
       "name": "쿠팡 베이직 천연펄프 3겹 롤 화장지",
