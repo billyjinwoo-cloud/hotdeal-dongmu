@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-18 21:30 KST",
+  "updated_at": "2026-12-19 09:00 KST",
   "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "deals": [
+    {
+      "id": "328677319",
+      "name": "쿠팡 베이직 천연펄프 3겹 롤 화장지",
+      "category": "생활·세제",
+      "source_category": "생활용품",
+      "price": 11890,
+      "point": "30m 30롤 넉넉하게 쟁여두는 3겹 천연펄프 화장지",
+      "url": "https://link.coupang.com/a/jA1sOnJGhw",
+      "rocket": true,
+      "free_shipping": false,
+      "added_at": "2026-12-19 09:00"
+    },
     {
       "id": "9235174023",
       "name": "다우니 호텔 컬렉션 화이트티 초고농축 섬유유연제 본품",
